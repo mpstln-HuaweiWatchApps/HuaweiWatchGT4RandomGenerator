@@ -1,0 +1,141 @@
+<div class="container" onswipe="handleSwipe">
+<!-- СТРАНИЦА 1: ГЕНЕРАТОР СЛУЧАЙНЫХ ЧИСЕЛ -->
+    <div class="screen" if="{{ screen === 'main' }}">
+        <div class="top-header">
+            <text class="title-left">Number</text>
+            <input class="hist-open-btn" type="button" value="History" onclick="openHistory('num')" />
+        </div>
+
+        <div class="result-box" onclick="generate">
+            <text class="result-text">{{ result }}</text>
+        </div>
+
+        <div class="range-row">
+            <div class="range-card" onclick="openKeypad('min')">
+                <text class="range-label">Min</text>
+                <text class="range-val">{{ minVal }}</text>
+            </div>
+            <div class="range-card" onclick="openKeypad('max')">
+                <text class="range-label">Max</text>
+                <text class="range-val">{{ maxVal }}</text>
+            </div>
+        </div>
+
+        <div class="bottom-actions">
+            <input class="norepeat-btn" style="background-color: {{ noRepeat ? '#1f71ff' : '#242426' }}" type="button" value="{{ noRepeatLabel }}" onclick="toggleNoRepeat" />
+            <input class="gen-btn" type="button" value="Generate" onclick="generate" />
+        </div>
+
+        <div class="dots-row">
+            <text class="dot-active">●</text>
+            <text class="dot-inactive">●</text>
+            <text class="dot-inactive">●</text>
+        </div>
+    </div>
+
+<!-- ЭКРАН ЦИФРОВОЙ КЛАВИАТУРЫ -->
+    <div class="screen kb-screen" if="{{ screen === 'keypad' }}">
+        <div class="kb-top">
+            <input class="mini-btn cancel-btn" type="button" value="X" onclick="cancelEdit" />
+            <text class="temp-box">{{ tempInput }}</text>
+            <input class="mini-btn ok-btn" type="button" value="OK" onclick="confirmEdit" />
+        </div>
+
+        <div class="kb-row" for="{{ keypadRows }}">
+            <input class="num-key" type="button" for="{{ $item }}" value="{{ $item }}" onclick="pressDigit($item)" />
+        </div>
+
+        <div class="kb-row">
+            <input class="num-key sign-key" if="{{ editingField !== 'pwdLen' }}" type="button" value="+/-" onclick="toggleSign" />
+            <input class="num-key" style="width: {{ editingField === 'pwdLen' ? '200px' : '96px' }}" type="button" value="0" onclick="pressDigit('0')" />
+            <input class="num-key back-key" type="button" value="←" onclick="pressBackspace" />
+        </div>
+    </div>
+
+<!-- СТРАНИЦА 2: ГЕНЕРАТОР ПАРОЛЕЙ -->
+    <div class="screen" if="{{ screen === 'password' }}">
+        <div class="top-header">
+            <text class="title-left">Password</text>
+            <input class="hist-open-btn" type="button" value="History" onclick="openHistory('pwd')" />
+        </div>
+
+        <div class="pwd-box" onclick="generatePassword">
+            <text class="pwd-text" style="font-size: {{ pwdLength > 13 ? '19px' : (pwdLength > 10 ? '23px' : '27px') }}">{{ passwordResult }}</text>
+        </div>
+
+        <div class="len-row">
+            <input class="len-btn" type="button" value="-" onclick="changePwdLength(-1)" />
+            <text class="len-label" onclick="openKeypad('pwdLen')">Length: {{ pwdLength }}</text>
+            <input class="len-btn" type="button" value="+" onclick="changePwdLength(1)" />
+        </div>
+
+        <div class="toggle-row">
+            <input class="toggle-btn" style="background-color: {{ useDigits ? '#1f71ff' : '#242426' }}" type="button" value="123" onclick="toggleOption('useDigits')" />
+            <input class="toggle-btn" style="background-color: {{ useLower ? '#1f71ff' : '#242426' }}" type="button" value="abc" onclick="toggleOption('useLower')" />
+        </div>
+
+        <div class="toggle-row">
+            <input class="toggle-btn" style="background-color: {{ useUpper ? '#1f71ff' : '#242426' }}" type="button" value="ABC" onclick="toggleOption('useUpper')" />
+            <input class="toggle-btn" style="background-color: {{ useSymbols ? '#1f71ff' : '#242426' }}" type="button" value="#$@" onclick="toggleOption('useSymbols')" />
+        </div>
+
+        <input class="gen-btn pwd-gen-btn" type="button" value="Refresh" onclick="generatePassword" />
+
+        <div class="dots-row">
+            <text class="dot-inactive">●</text>
+            <text class="dot-active">●</text>
+            <text class="dot-inactive">●</text>
+        </div>
+    </div>
+
+<!-- СТРАНИЦА 3: МОНЕТА И КУБИКИ -->
+    <div class="screen" if="{{ screen === 'fun' }}">
+        <div class="fun-header">
+            <input class="hist-open-btn" type="button" value="History" onclick="openHistory('fun')" />
+            <input class="vibro-btn" style="background-color: {{ vibroEnabled ? '#1c3824' : '#2c2c2e' }}; color: {{ vibroEnabled ? '#30d158' : '#8e8e93' }}" type="button" value="{{ vibroEnabled ? 'Vibro: ON' : 'Vibro: OFF' }}" onclick="toggleVibro" />
+        </div>
+
+        <div class="fun-box" onclick="pressThrowBtn">
+            <text class="fun-main-text">{{ funResult }}</text>
+            <text class="fun-sub-text" if="{{ funSubResult }}">{{ funSubResult }}</text>
+        </div>
+
+        <div class="fun-grid-row">
+            <input class="fun-mode-btn" style="background-color: {{ funMode === 'coin' ? '#1f71ff' : '#242426' }}" type="button" value="Coin" onclick="selectFunMode('coin')" />
+            <input class="fun-mode-btn" style="background-color: {{ funMode === '1d6' ? '#1f71ff' : '#242426' }}" type="button" value="1×D6" onclick="selectFunMode('1d6')" />
+        </div>
+
+        <div class="fun-grid-row">
+            <input class="fun-mode-btn" style="background-color: {{ funMode === '2d6' ? '#1f71ff' : '#242426' }}" type="button" value="2×D6" onclick="selectFunMode('2d6')" />
+            <input class="fun-mode-btn" style="background-color: {{ funMode === 'd20' ? '#1f71ff' : '#242426' }}" type="button" value="D20" onclick="selectFunMode('d20')" />
+        </div>
+
+        <input class="gen-btn fun-roll-btn" type="button" value="Roll" onclick="pressThrowBtn" />
+
+        <div class="dots-row">
+            <text class="dot-inactive">●</text>
+            <text class="dot-inactive">●</text>
+            <text class="dot-active">●</text>
+        </div>
+    </div>
+
+<!-- ЭКРАН 4: ИСТОРИЯ ПОСЛЕДНИХ РЕЗУЛЬТАТОВ -->
+    <div class="screen" if="{{ screen === 'history' }}">
+        <div class="hist-top">
+            <input class="hist-back-btn" type="button" value="<" onclick="closeHistory" />
+            <text class="hist-title">{{ historyTitle }}</text>
+            <input class="hist-clear-btn" type="button" value="Clear" onclick="clearCurrentHistory" />
+        </div>
+
+        <text class="hist-empty" if="{{ currentHistoryList.length === 0 }}">History is empty</text>
+
+        <list class="hist-list" if="{{ currentHistoryList.length > 0 }}">
+            <list-item class="hist-item" for="{{ currentHistoryList }}" tid="id">
+                <div class="hist-card">
+                    <text class="hist-val">{{ $item.val }}</text>
+                    <text class="hist-meta">{{ $item.meta }}</text>
+                </div>
+            </list-item>
+        </list>
+    </div>
+</div>

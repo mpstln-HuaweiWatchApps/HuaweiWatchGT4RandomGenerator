@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "MainAbility_desc",
+      "value": "Random Number Generator"
+    },
+    {
+      "name": "MainAbility_label",
+      "value": "Random"
+    }
+  ]
+}

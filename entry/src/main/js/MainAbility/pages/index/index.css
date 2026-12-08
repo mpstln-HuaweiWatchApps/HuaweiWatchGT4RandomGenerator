@@ -1,0 +1,442 @@
+.container {
+  width: 466px;
+  height: 466px;
+  background-color: #000000;
+  justify-content: center;
+  align-items: center;
+}
+
+.screen {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 466px;
+  height: 466px;
+  padding-top: 36px;
+}
+
+.dots-row {
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 120px;
+  height: 22px;
+  margin-top: 6px;
+}
+
+.dot-active {
+  font-size: 16px;
+  color: #00e5ff;
+  text-align: center;
+  width: 18px;
+}
+
+.dot-inactive {
+  font-size: 14px;
+  color: #666666;
+  text-align: center;
+  width: 18px;
+}
+
+.kb-screen {
+  padding-top: 44px;
+}
+
+/* Верхний заголовок с кнопкой истории */
+.top-header {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 266px;
+  height: 32px;
+  margin-bottom: 6px;
+}
+
+.title-left {
+  font-size: 17px;
+  color: #8e8e93;
+  width: 148px;
+}
+
+.hist-open-btn {
+  width: 96px;
+  height: 30px;
+  font-size: 14px;
+  background-color: #242426;
+  color: #5ac8fa;
+  border-radius: 15px;
+}
+
+/* Страница 1: Случайные числа */
+.result-box {
+  width: 310px;
+  height: 96px;
+  background-color: #1c1c1e;
+  border-radius: 24px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.result-text {
+  font-size: 50px;
+  color: #00e5ff;
+  text-align: center;
+  width: 294px;
+}
+
+.range-row {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 310px;
+  height: 74px;
+  margin-bottom: 10px;
+}
+
+.range-card {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 148px;
+  height: 74px;
+  background-color: #1c1c1e;
+  border-radius: 18px;
+}
+
+.range-label {
+  font-size: 15px;
+  color: #8e8e93;
+  text-align: center;
+  width: 120px;
+}
+
+.range-val {
+  font-size: 24px;
+  color: #ffffff;
+  text-align: center;
+  width: 136px;
+  margin-top: 2px;
+}
+
+.bottom-actions {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 310px;
+  height: 94px;
+}
+
+.norepeat-btn {
+  width: 230px;
+  height: 38px;
+  font-size: 16px;
+  color: #ffffff;
+  border-radius: 19px;
+  margin-bottom: 8px;
+}
+
+.gen-btn {
+  width: 230px;
+  height: 48px;
+  font-size: 20px;
+  background-color: #1f71ff;
+  color: #ffffff;
+  border-radius: 24px;
+}
+
+/* Цифровая клавиатура */
+.kb-top {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 290px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.temp-box {
+  width: 164px;
+  height: 48px;
+  font-size: 26px;
+  color: #ffd60a;
+  background-color: #1c1c1e;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.mini-btn {
+  width: 54px;
+  height: 48px;
+  font-size: 20px;
+  border-radius: 14px;
+  color: #ffffff;
+}
+
+.cancel-btn {
+  background-color: #3a1c1c;
+  color: #ff6666;
+}
+
+.ok-btn {
+  background-color: #1f71ff;
+}
+
+.kb-row {
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 340px;
+  height: 62px;
+  margin-bottom: 6px;
+}
+
+.num-key {
+  width: 96px;
+  height: 56px;
+  font-size: 26px;
+  background-color: #242426;
+  color: #ffffff;
+  border-radius: 16px;
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+.sign-key {
+  background-color: #2c2c2e;
+  color: #ffd60a;
+  font-size: 22px;
+}
+
+.back-key {
+  background-color: #3a1c1c;
+  color: #ff6666;
+}
+
+/* Страница 2: Генератор паролей */
+.pwd-box {
+  flex-direction: column;
+  width: 320px;
+  height: 80px;
+  background-color: #1c1c1e;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.pwd-text {
+  color: #30d158;
+  text-align: center;
+  width: 304px;
+}
+
+.len-row {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 280px;
+  height: 44px;
+  margin-bottom: 8px;
+}
+
+.len-btn {
+  width: 56px;
+  height: 42px;
+  font-size: 24px;
+  background-color: #2c2c2e;
+  color: #ffffff;
+  border-radius: 14px;
+}
+
+.len-label {
+  font-size: 19px;
+  color: #00e5ff;
+  text-align: center;
+  width: 156px;
+  height: 42px;
+  background-color: #1c1c1e;
+  border-radius: 12px;
+}
+
+.toggle-row {
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 310px;
+  height: 46px;
+  margin-bottom: 6px;
+}
+
+.toggle-btn {
+  width: 142px;
+  height: 42px;
+  font-size: 19px;
+  color: #ffffff;
+  border-radius: 14px;
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+.pwd-gen-btn {
+  width: 200px;
+  height: 44px;
+  font-size: 19px;
+  margin-top: 4px;
+}
+
+/* Страница 3: Монета и кубики */
+.fun-header {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 224px;
+  height: 32px;
+  margin-bottom: 6px;
+}
+
+.fun-title {
+  font-size: 16px;
+  color: #8e8e93;
+  text-align: center;
+  width: 96px;
+}
+
+.vibro-btn {
+  width: 112px;
+  height: 30px;
+  font-size: 13px;
+  border-radius: 15px;
+}
+
+.fun-box {
+  flex-direction: column;
+  width: 310px;
+  height: 96px;
+  background-color: #1c1c1e;
+  border-radius: 24px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.fun-main-text {
+  font-size: 38px;
+  color: #ffd60a;
+  text-align: center;
+  width: 290px;
+}
+
+.fun-sub-text {
+  font-size: 16px;
+  color: #8e8e93;
+  text-align: center;
+  width: 280px;
+  margin-top: 2px;
+}
+
+.fun-grid-row {
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 320px;
+  height: 48px;
+  margin-bottom: 6px;
+}
+
+.fun-mode-btn {
+  width: 148px;
+  height: 44px;
+  font-size: 19px;
+  color: #ffffff;
+  border-radius: 14px;
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+.fun-roll-btn {
+  width: 210px;
+  height: 46px;
+  font-size: 20px;
+  margin-top: 4px;
+}
+
+/* Экран 4: История результатов */
+.hist-top {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 286px;
+  height: 42px;
+  margin-bottom: 10px;
+}
+
+.hist-back-btn {
+  width: 48px;
+  height: 40px;
+  font-size: 20px;
+  background-color: #242426;
+  color: #ffffff;
+  border-radius: 20px;
+}
+
+.hist-title {
+  font-size: 18px;
+  color: #ffffff;
+  text-align: center;
+  width: 154px;
+}
+
+.hist-clear-btn {
+  width: 72px;
+  height: 40px;
+  font-size: 14px;
+  background-color: #3a1c1c;
+  color: #ff6666;
+  border-radius: 20px;
+}
+
+.hist-empty {
+  font-size: 19px;
+  color: #777777;
+  margin-top: 100px;
+  text-align: center;
+  width: 280px;
+}
+
+.hist-list {
+  width: 350px;
+  height: 310px;
+}
+
+.hist-item {
+  width: 350px;
+  height: 58px;
+  justify-content: center;
+  align-items: center;
+}
+
+.hist-card {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 330px;
+  height: 50px;
+  background-color: #1c1c1e;
+  border-radius: 14px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.hist-val {
+  font-size: 21px;
+  color: #00e5ff;
+  width: 200px;
+}
+
+.hist-meta {
+  font-size: 14px;
+  color: #8e8e93;
+  text-align: right;
+  width: 100px;
+}
