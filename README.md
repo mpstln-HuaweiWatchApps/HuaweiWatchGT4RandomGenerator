@@ -1,41 +1,45 @@
-# 🎲 Random & Password Generator для HUAWEI WATCH (Lite Wearable)
+# 🎲 Random & Password Generator for HUAWEI WATCH (Lite Wearable)
 
-Удобное автономное приложение-генератор для умных часов **HUAWEI WATCH GT 4 / GT 5** (и других моделей на базе HarmonyOS Lite Wearable с круглым экраном `466×466 px`). Объединяет в себе генератор случайных чисел с режимом без повторов, гибкий генератор паролей, а также бросок монеты и игральных кубиков с виброоткликом.
-
----
-
-## ✨ Возможности
-
-### 1. 🔢 Генератор случайных чисел
-* **Настраиваемый диапазон («От» и «До»):** удобная крупная цифровая клавиатура с поддержкой **отрицательных чисел** (`+/-`), умной очисткой при начале ввода и посимвольным редактированием (`←`).
-* **Режим «Без повторов»:** исключает повторное выпадение уже сыгравших чисел до тех пор, пока не пройдут все варианты в заданном диапазоне.
-* **Счётчик прогресса:** наглядно показывает, сколько чисел уже выпало из общего количества (например, `Без повторов: 14 / 100`).
-* **История:** сохраняет до **10 последних** выпавших чисел с указанием диапазона.
-
-### 2. 🔐 Генератор паролей
-* **Настройка длины (от 1 до 16 символов):** изменение кнопками `-` / `+` или прямой ввод нужного числа с цифровой клавиатуры по нажатию на счётчик длины.
-* **Выбор наборов символов:** независимое включение/выключение цифр (`123`), строчных (`abc`), заглавных (`ABC`) английских букв и спецсимволов (`#$@`).
-* **История:** хранит до **5 последних** сгенерированных паролей.
-
-### 3. 🎲 Монета и игральные кубики
-* **4 режима в один тап:** бросок монеты (**Орёл / Решка**) и кубики (**1×D6**, **2×D6** с отображением суммы и каждого кубика, **D20**).
-* **Тактильный отклик:** опциональная короткая вибрация при нажатии на кнопку «Бросить» (по умолчанию выключена, состояние запоминается).
-* **История:** сохраняет до **10 последних** бросков.
-
-### 💾 Полное сохранение состояния
-Приложение автоматически сохраняет в локальную память часов (`@system.file`) последнюю открытую вкладку, все настройки, текущие результаты, прогресс режима «Без повторов» и списки истории — при повторном открытии вы продолжаете ровно с того места, на котором остановились.
+A convenient standalone generator app for **HUAWEI WATCH GT 4 / GT 5** smartwatches (and other HarmonyOS Lite Wearable models with a `466×466 px` circular display). It combines a random number generator with a no-repeat mode, a flexible password generator, as well as a coin flipper and dice roller with haptic feedback.
 
 ---
 
-## 📸 Скриншоты
+## ✨ Features
+
+### 1. 🔢 Random Number Generator
+
+* **Customizable range ("From" and "To"):** A convenient large numeric keypad with support for **negative numbers** (`+/-`), smart clear on input start, and character-by-character editing (`←`).
+* **"No Repeats" mode:** Excludes previously drawn numbers until all options within the specified range have been rolled.
+* **Progress counter:** Clearly displays how many numbers have already been drawn out of the total count (e.g., `No repeats: 14 / 100`).
+* **History:** Saves up to the **last 10** generated numbers along with their specified range.
+
+### 2. 🔐 Password Generator
+
+* **Customizable length (from 1 to 16 characters):** Adjust using the `-` / `+` buttons or enter the exact number directly via the numeric keypad by tapping the length counter.
+* **Character set selection:** Independently toggle digits (`123`), lowercase (`abc`), uppercase (`ABC`) English letters, and special characters (`#$@`).
+* **History:** Stores up to the **last 5** generated passwords.
+
+### 3. 🎲 Coin & Dice Roller
+
+* **4 modes in a single tap:** Coin flip (**Heads / Tails**) and dice rolls (**1×D6**, **2×D6** showing both the total sum and each individual die, and **D20**).
+* **Haptic feedback:** Optional short vibration when tapping the "Roll" button (disabled by default; state is remembered).
+* **History:** Saves up to the **last 10** rolls.
+
+### 💾 Full State Persistence
+
+The app automatically saves the last opened tab, all settings, current results, "No Repeats" mode progress, and history lists to the watch's local storage (`@system.file`) — when you reopen the app, you pick up right where you left off.
+
+---
+
+## 📸 Screenshots
 
 <table>
   <tr>
-    <td align="center" width="120"><b>Числа</b></td>
-    <td align="center" width="120"><b>Ввод</b></td>
-    <td align="center" width="120"><b>Пароли</b></td>
-    <td align="center" width="120"><b>Бросок</b></td>
-    <td align="center" width="120"><b>История</b></td>
+    <td align="center" width="120"><b>Numbers</b></td>
+    <td align="center" width="120"><b>Input</b></td>
+    <td align="center" width="120"><b>Passwords</b></td>
+    <td align="center" width="120"><b>Roll</b></td>
+    <td align="center" width="120"><b>History</b></td>
   </tr>
   <tr>
     <td align="center" width="120"><img src="https://i.postimg.cc/Prt2BSkn/Watch-Screenshot-20261207-181031.png" width="125" alt="Числа"></td>
@@ -48,46 +52,51 @@
 
 ---
 
-## 🧭 Управление
+## 🧭 Navigation & Controls
 
-* **Свайп влево / вправо:** переключение между страницами (`Числа` ↔ `Пароли` ↔ `Монета и кубики`).
-* **Свайп вправо на первой странице:** выход из приложения.
-* **Свайп вправо на клавиатуре или в истории:** возврат на предыдущий экран.
-* **Нажатие на карточку с результатом:** мгновенная перегенерация числа, пароля или повторный бросок.
+* **Swipe left / right:** Switch between pages (`Numbers` ↔ `Passwords` ↔ `Coin & Dice`).
+* **Swipe right on the first page:** Exit the application.
+* **Swipe right on the keypad or history screen:** Return to the previous screen.
+* **Tap on the result card:** Instantly regenerate a number, password, or re-roll.
 
 ---
 
-## 🛠 Сборка и установка на часы
+## 🛠 Building & Installation
 
-### Требования
-* **DevEco Studio** (с поддержкой Lite Wearable SDK / API 10).
-* Подписанный профиль разработки (`.p7b`) и сертификат (`.cer`), сгенерированные в AppGallery Connect для вашего устройства.
+### Requirements
 
-### Инструкция по сборке
-1. Склонируйте репозиторий:
+* **DevEco Studio** (with Lite Wearable SDK / API 10 support).
+* A signed development profile (`.p7b`) and certificate (`.cer`) generated in AppGallery Connect for your device.
+
+### Build Instructions
+
+1. Clone the repository:
+
    ```bash
    git clone https://github.com/mpstln-HuaweiWatchApps/HuaweiWatchGT4RandomGenerator
    ```
-2. Откройте папку проекта в **DevEco Studio**.
-3. Настройте подпись приложения в **File → Project Structure → Signing Configs** (укажите ваши файлы `.p12`, `.cer` и `.p7b`).
-4. Соберите установочный пакет: **Build → Build Hap(s)/APP(s) → Build Hap(s)**.
-5. Готовый файл `entry-default-signed.hap` находится в директории:
+
+2. Open the project folder in **DevEco Studio**.
+3. Configure app signing in **File → Project Structure → Signing Configs** (specify your `.p12`, `.cer`, and `.p7b` files).
+4. Build the installation package: **Build → Build Hap(s)/APP(s) → Build Hap(s)**.
+5. The compiled `entry-default-signed.hap` file will be located in:
+
    ```text
    entry/build/default/outputs/default/entry-default-signed.hap
    ```
-6. Перенесите `.hap`-файл на смартфон (в папку `haps`) и установите на часы через **DevEco Assistant**.
+
+6. Transfer the `.hap` file to your smartphone (into the `haps` folder) and install it on your watch via **DevEco Assistant**.
 
 ---
 
-## 📂 Структура проекта
+## 📂 Project Structure
 
 ```text
 ├── entry/src/main/
-│   ├── config.json                                 # Конфигурация приложения и разрешения (vibrate)
+│   ├── config.json                                 # App configuration and permissions (vibrate)
 │   └── js/MainAbility/pages/index/
-│       ├── index.hml                               # Разметка всех экранов и списков истории
-│       ├── index.css                               # Адаптивные стили под круглый экран 466×466 px
-│       └── index.js                                # Логика генераторов, клавиатуры и сохранения в файл
-└── .gitignore                                      # Исключения сборки и файлов подписи
+│       ├── index.hml                               # Layout for all screens and history lists
+│       ├── index.css                               # Responsive styles for 466×466 px circular screen
+│       └── index.js                                # Generators, keypad, and file storage logic
+└── .gitignore                                      # Build artifacts and signing files exclusions
 ```
-
