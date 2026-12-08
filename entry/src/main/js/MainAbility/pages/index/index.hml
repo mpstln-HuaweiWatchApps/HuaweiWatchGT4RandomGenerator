@@ -1,5 +1,5 @@
 <div class="container" onswipe="handleSwipe">
-<!-- СТРАНИЦА 1: ГЕНЕРАТОР СЛУЧАЙНЫХ ЧИСЕЛ -->
+<!-- PAGE 1: RANDOM NUMBER GENERATOR -->
     <div class="screen" if="{{ screen === 'main' }}">
         <div class="top-header">
             <text class="title-left">Number</text>
@@ -33,7 +33,7 @@
         </div>
     </div>
 
-<!-- ЭКРАН ЦИФРОВОЙ КЛАВИАТУРЫ -->
+<!-- NUMERIC KEYPAD SCREEN -->
     <div class="screen kb-screen" if="{{ screen === 'keypad' }}">
         <div class="kb-top">
             <input class="mini-btn cancel-btn" type="button" value="X" onclick="cancelEdit" />
@@ -52,7 +52,7 @@
         </div>
     </div>
 
-<!-- СТРАНИЦА 2: ГЕНЕРАТОР ПАРОЛЕЙ -->
+<!-- PAGE 2: PASSWORD GENERATOR -->
     <div class="screen" if="{{ screen === 'password' }}">
         <div class="top-header">
             <text class="title-left">Password</text>
@@ -88,7 +88,7 @@
         </div>
     </div>
 
-<!-- СТРАНИЦА 3: МОНЕТА И КУБИКИ -->
+<!-- PAGE 3: COIN AND DICE -->
     <div class="screen" if="{{ screen === 'fun' }}">
         <div class="fun-header">
             <input class="hist-open-btn" type="button" value="History" onclick="openHistory('fun')" />
@@ -119,7 +119,7 @@
         </div>
     </div>
 
-<!-- ЭКРАН 4: ИСТОРИЯ ПОСЛЕДНИХ РЕЗУЛЬТАТОВ -->
+<!-- SCREEN 4: RECENT RESULTS HISTORY -->
     <div class="screen" if="{{ screen === 'history' }}">
         <div class="hist-top">
             <input class="hist-back-btn" type="button" value="<" onclick="closeHistory" />

@@ -29,19 +29,19 @@ export default {
             ['4', '5', '6'],
             ['7', '8', '9']
         ],
-        // Настройки паролей
+        // Password settings
         pwdLength: 7,
         useDigits: true,
         useLower: true,
         useUpper: true,
         useSymbols: true,
         passwordResult: '',
-        // Страница 3: Монета и кубики
+        // Page 3: Coin and dice
         funMode: 'coin',
         funResult: 'Heads',
         funSubResult: 'Coin',
         vibroEnabled: false,
-        // Списки истории (10 чисел, 5 паролей, 10 бросков)
+        // History lists (10 numbers, 5 passwords, 10 rolls)
         numHistory: [],
         pwdHistory: [],
         funHistory: [],

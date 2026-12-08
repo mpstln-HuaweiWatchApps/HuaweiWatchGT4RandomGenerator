@@ -42,7 +42,7 @@
   padding-top: 44px;
 }
 
-/* Верхний заголовок с кнопкой истории */
+/* Top header with history button */
 .top-header {
   flex-direction: row;
   justify-content: space-between;
@@ -67,7 +67,7 @@
   border-radius: 15px;
 }
 
-/* Страница 1: Случайные числа */
+/* Page 1: Random numbers */
 .result-box {
   width: 310px;
   height: 96px;
@@ -145,7 +145,7 @@
   border-radius: 24px;
 }
 
-/* Цифровая клавиатура */
+/* Numeric keypad */
 .kb-top {
   flex-direction: row;
   justify-content: space-between;
@@ -213,7 +213,7 @@
   color: #ff6666;
 }
 
-/* Страница 2: Генератор паролей */
+/* Page 2: Password generator */
 .pwd-box {
   flex-direction: column;
   width: 320px;
@@ -285,7 +285,7 @@
   margin-top: 4px;
 }
 
-/* Страница 3: Монета и кубики */
+/* Page 3: Coin and dice */
 .fun-header {
   flex-direction: row;
   justify-content: space-between;
@@ -361,7 +361,7 @@
   margin-top: 4px;
 }
 
-/* Экран 4: История результатов */
+/* Screen 4: Results history */
 .hist-top {
   flex-direction: row;
   justify-content: space-between;
